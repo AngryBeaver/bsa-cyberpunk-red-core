@@ -1,3 +1,5 @@
+# 1.2.2
+- fix a bug with abilityTests
 # 1.2.1
 - fix a bug with active tab thx to "ItellStorys" for reporting this
 # 1.2.0
