@@ -1,3 +1,9 @@
+# 1.4.0
+- vtt-12 onwards support
+- fix a bug with abilities.
+- adapt look to cpr look.
+# 1.3.0
+- eol vtt-10 support new branch
 # 1.2.2
 - fix a bug with abilityTests
 # 1.2.1
