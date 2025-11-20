@@ -1,3 +1,5 @@
+# 1.3.0
+- vtt-10 eol support
 # 1.2.2
 - fix a bug with abilityTests
 # 1.2.1
